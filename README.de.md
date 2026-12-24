@@ -11,10 +11,12 @@ einen Codec und legt beides samt Rückweg in einem `.uds7`-Archiv ab. Jede Datei
 
 | System | Datei |
 |---|---|
-| Windows (64 Bit) | [Setup (.exe)](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.exe) · [als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.zip) |
-| Linux (x86-64) | [Setup (.sh)](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.sh) |
+| Windows (64 Bit) | **[Setup als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.zip)** · [direkt als .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.exe) |
+| Linux (x86-64) | **[Setup als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup-linux.zip)** · [direkt als .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.sh) |
 
-Prüfsummen: `SHA256SUMS` im [Release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.46.6). Die Dateien sind dieselben wie auf [threadcore.de](https://threadcore.de/udisco/).
+Probleme beim Download? Nimm die ZIP: Manche Browser und Virenscanner halten einzelne `.exe`- oder `.sh`-Dateien an. Jede ZIP enthält genau dasselbe Setup; entpacken und starten.
+
+Prüfsummen: `SHA256SUMS` im [Release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.46.6). Die Setups sind dieselben wie auf [threadcore.de](https://threadcore.de/udisco/).
 Das Windows-Setup ist mit dem eigenen Zertifikat von ThreadCore signiert, das Windows nicht kennt. Windows kann deshalb warnen; vergleiche vorher die Prüfsumme.
 
 ## Was es kann
