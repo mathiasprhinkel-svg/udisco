@@ -43,6 +43,12 @@ udisco-uds7 extract archive.uds7 <target>
 
 The film illustrates the principle and is not a measurement of UDiSCo.
 
+## Article
+
+**[Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)** (guest post on BuildForPeople, 24 December 2026)
+
+How much space does lossless compression of AI model weights really save? The article works through a published model, explains what quantization gives up and checks a copy byte by byte before the original is deleted. By Mathias P.R. Hinkel, developer of UDiSCo; the benchmark figures are ThreadCore's own measurements.
+
 ## Update check
 
 When looking for updates, the window program sends a random installation ID, the program version and the platform to threadcore.de. It does so at start
