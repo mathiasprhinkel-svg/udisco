@@ -33,6 +33,16 @@ udisco-uds7 verify archiv.uds7
 udisco-uds7 extract archiv.uds7 <Zielordner>
 ```
 
+## Demo
+
+[![Film zur UDS7-Demo](assets/udisco-demo-poster.jpg)](https://github.com/mathiasprhinkel-svg/udisco/releases/download/demo/udisco-demo-720p.mp4)
+
+- **Film**, 2:38 Minuten: [HD, 99,9 MB](https://github.com/mathiasprhinkel-svg/udisco/releases/download/demo/udisco-demo-720p.mp4) · [Full HD, 318,3 MB](https://github.com/mathiasprhinkel-svg/udisco/releases/download/demo/udisco-demo-1080p.mp4)
+- **UDS7 156K Demo**: derselbe Film als eine HTML-Datei mit 150.637 Bytes. Sie enthält kein Video, der Browser berechnet Bild, Musik und Stimme beim
+  Abspielen selbst. [Im Browser starten](https://threadcore.de/udisco/udisco-uds7-156k-demo-2d.html) oder [die Datei](demo/udisco-uds7-156k-demo-2d.html) herunterladen und öffnen. Am besten am Computer mit aktueller Grafikkarte.
+
+Der Film veranschaulicht das Prinzip und ist keine Messung von UDiSCo.
+
 ## Update-Suche
 
 Bei der Suche nach Updates sendet das Fensterprogramm eine zufällige Kennung der Installation, die Programmversion und die Plattform an threadcore.de. Beim Start
