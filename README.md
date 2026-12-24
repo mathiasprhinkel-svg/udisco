@@ -1,0 +1,46 @@
+![UDiSCo 1.46.6](assets/udisco-en.jpg)
+
+# UDiSCo
+
+[Deutsch](README.de.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.46.6
+
+**UDiSCo compresses files losslessly by looking for structure in them.** It analyses the data, picks reversible transformations and a codec,
+and stores both together with the way back in a `.uds7` archive. Every file is restored bit for bit and checked against its SHA-256.
+
+## Download
+
+| System | File |
+|---|---|
+| Windows (64 bit) | [Setup (.exe)](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.exe) · [as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.zip) |
+| Linux (x86-64) | [Setup (.sh)](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.46.6/udisco-uds7-1.46.6-setup.sh) |
+
+Checksums: `SHA256SUMS` in the [release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.46.6). The files are identical to those on [threadcore.de](https://threadcore.de/udisco/).
+The Windows setup is signed with ThreadCore's own certificate, which Windows does not know. Windows may therefore show a warning; compare the checksum first.
+
+## What it does
+
+- Window program and command line for Windows and Linux, in English and German
+- Packs, lists, verifies and extracts `.uds7` archives
+- Levels `min` (fastest), `mod` (balanced), `max` (small, slow) and `ultra` (all candidates)
+- Reads and converts zip, tar, tar.gz, tar.bz2, tar.xz, tar.zst, gz, bz2, xz, zst, lzma and 7z
+- Own packing targets for AI model weights (`model`, `gchunk`)
+
+```text
+udisco-uds7 pack   <folder> archive.uds7 --stufe mod
+udisco-uds7 verify archive.uds7
+udisco-uds7 extract archive.uds7 <target>
+```
+
+## Update check
+
+When looking for updates, the window program sends a random installation ID, the program version and the platform to threadcore.de. It does so at start
+unless the automatic check is switched off. Details: section 6 of the [license](LICENSE).
+
+## License
+
+> License: Proprietary – Free to Use  
+> Copyright © 2026 Mathias Hinkel – ThreadCore  
+> Free for personal and commercial use. Source code is not publicly available. Subject to the UDS7 License.  
+
+The full text is in [LICENSE](LICENSE); the German version prevails. Components of third parties: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+This repository holds the description and the releases, no source code. Bug reports are welcome under [Issues](https://github.com/mathiasprhinkel-svg/udisco/issues).

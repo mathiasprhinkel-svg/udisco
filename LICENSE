@@ -1,0 +1,187 @@
+License: Proprietary – Free to Use
+Copyright © 2026 Mathias Hinkel – ThreadCore
+Free for personal and commercial use. Source code is not publicly available. Subject to the UDS7 License.
+
+===========================================================================
+
+UDS7-Lizenz
+Version 1.2 vom 09.12.2026 (geändert: Ziffer 6.1 und 6.3)
+
+Copyright (c) 2026 Mathias P.R. Hinkel
+
+Hinweis: Die deutsche Fassung ist verbindlich; die englische Fassung dient
+der Verständlichkeit. Dieser Text ist ein vom Rechteinhaber formulierter
+Lizenzentwurf und ersetzt keine anwaltliche Prüfung.
+
+===========================================================================
+DEUTSCHE FASSUNG (verbindlich)
+===========================================================================
+
+Gegenstand
+
+Diese Lizenz gilt für uds7 als System: die Beschreibung des Archivformats
+uds7 und das eigenständige Werkzeug uds7 (Programm, Installations- und
+Deinstallationsskripte, Symbole, Beschreibung), wie sie unter dieser Lizenz
+veröffentlicht sind. uds7 soll so frei nutzbar sein wie ein verbreitetes
+Archivformat: Jeder soll uds7-Archive lesen und schreiben können.
+
+1. Erlaubnis
+
+Jedermann -- natürliche und juristische Personen, privat, gewerblich und
+kommerziell -- darf unentgeltlich und ohne weitere Genehmigung
+
+1.1 das Werkzeug uds7 nutzen, vervielfältigen und weitergeben, in
+    Quell- oder Binärform, verändert oder unverändert;
+1.2 uds7-Archive erzeugen, lesen, verändern und weitergeben;
+1.3 das Archivformat uds7 in eigener Software umsetzen (Lesen und
+    Schreiben), auch in proprietärer Software und unter eigener Lizenz.
+
+2. Bedingungen
+
+2.1 Wer das Werkzeug in Quellform weitergibt, behält den obigen
+    Copyright-Vermerk, diese Lizenz und den Gewährleistungsausschluss bei.
+2.2 Wer das Werkzeug in Binärform weitergibt, gibt den Copyright-Vermerk,
+    diese Lizenz und den Gewährleistungsausschluss in der beigelegten
+    Dokumentation oder einer anderen dem Empfänger zugänglichen Datei an.
+2.3 Veränderte Fassungen des Werkzeugs müssen deutlich als verändert
+    gekennzeichnet sein und dürfen nicht als das Original ausgegeben werden.
+2.4 Die Bezeichnung „uds7" darf eine Umsetzung nur tragen, wenn die von ihr
+    erzeugten Archive mit dem Referenzwerkzeug gelesen werden können. Wer
+    das Format verändert, nennt seine Fassung anders oder kennzeichnet sie
+    deutlich als abweichend.
+2.5 Der Name des Rechteinhabers darf nicht verwendet werden, um eine
+    Umsetzung oder veränderte Fassung als vom Rechteinhaber stammend,
+    geprüft oder empfohlen darzustellen, sofern keine ausdrückliche
+    schriftliche Zustimmung vorliegt.
+
+3. Bestandteile Dritter
+
+Das Werkzeug kann Bestandteile Dritter enthalten (etwa eine eingebettete
+Python-Laufzeit unter der Python Software Foundation License). Diese
+bleiben ihren eigenen Lizenzen unterworfen; die Hinweise dazu liegen dem
+Werkzeug bei.
+
+4. Gewährleistungs- und Haftungsausschluss
+
+uds7 wird „wie besehen" bereitgestellt, ohne jede ausdrückliche oder
+stillschweigende Gewährleistung, insbesondere ohne Zusicherung der
+Marktgängigkeit, der Eignung für einen bestimmten Zweck oder der Freiheit
+von Rechten Dritter. Der Rechteinhaber haftet, soweit gesetzlich zulässig,
+nicht für Schäden aus der Nutzung oder Unmöglichkeit der Nutzung,
+insbesondere nicht für Datenverlust. Zwingende gesetzliche Haftung
+(insbesondere für Vorsatz, grobe Fahrlässigkeit und Verletzung von Leben,
+Körper oder Gesundheit) bleibt unberührt.
+
+5. Sonstiges
+
+5.1 Der Rechteinhaber kann neue Fassungen dieser Lizenz veröffentlichen.
+    Für Fassungen des Werkzeugs, die unter „UDS7-Lizenz 1.0“ oder
+    „UDS7-Lizenz 1.1“ veröffentlicht wurden, gilt weiter die jeweilige
+    Fassung. Wer auf eine Fassung des Werkzeugs wechselt, die unter
+    „UDS7-Lizenz 1.2“ veröffentlicht ist -- durch eine Neuinstallation
+    oder ein Update, bei dem diese Lizenz angenommen wird --, für den gilt
+    ab diesem Wechsel die Lizenz 1.2.
+5.2 Sollte eine Bestimmung unwirksam sein, bleibt die Wirksamkeit der
+    übrigen Bestimmungen unberührt.
+5.3 Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des
+    UN-Kaufrechts.
+
+6. Anonymes Mitzählen bei der Update-Suche
+
+6.1 Das Fensterprogramm des Werkzeugs zählt anonym mit. Jede Update-Anfrage
+    (Versionsabgleich) -- beim Start, solange Hilfe > Automatisch auf
+    Updates prüfen eingeschaltet ist, und über Hilfe > Nach Updates suchen
+    -- sendet an threadcore.de: eine zufällige Kennung dieser Installation
+    (128 Bit aus dem Zufallsgenerator des Systems, ohne Bezug zu Gerät,
+    Benutzer, Namen oder Dateien), die Programmversion und die Plattform
+    (Windows oder Linux). Die Kennung steht nur im Kopf der Anfrage, nicht
+    in der Adresse.
+6.2 Der Server speichert davon nur einen gesalzenen Hash der Kennung mit
+    dem Tag des letzten Abrufs, höchstens 31 Tage lang, und dauerhaft nur
+    Summen je Tag (aktive Installationen, Update-Suchen, Versionswechsel,
+    je Version und Plattform). Die Kennung selbst und die IP-Adresse werden
+    nicht gespeichert; der Webserver erhält die IP-Adresse wie bei jedem
+    Abruf nur für die Verbindung. Keine personenbezogenen Daten, keine
+    Cookies, kein Fremddienst.
+6.3 Das Mitzählen gehört zu jeder Update-Anfrage und lässt sich nicht
+    gesondert abschalten; die Kennung bleibt auf diesem Rechner
+    gespeichert. Ist Hilfe > Automatisch auf Updates prüfen ausgeschaltet,
+    fragt das Programm beim Start nicht an und sendet nur bei Hilfe > Nach
+    Updates suchen. Eine Abschaltung des Mitzählens unter einer früheren
+    Fassung gilt ab Fassung 1.2 nicht mehr.
+
+===========================================================================
+ENGLISH VERSION (for convenience; the German version prevails)
+===========================================================================
+
+UDS7 License, Version 1.2 of 9 December 2026 (changed: sections 6.1 and 6.3)
+Copyright (c) 2026 Mathias P.R. Hinkel
+
+Scope. This license covers uds7 as a system: the description of the uds7
+archive format and the standalone uds7 tool (program, installation and
+uninstallation scripts, icons, description) as published under this
+license. uds7 is meant to be as freely usable as a widespread archive
+format: everyone should be able to read and write uds7 archives.
+
+1. Permission. Anyone -- natural and legal persons, privately,
+commercially -- may, free of charge and without further permission, (1.1)
+use, copy and distribute the uds7 tool in source or binary form, modified
+or unmodified; (1.2) create, read, modify and distribute uds7 archives;
+(1.3) implement the uds7 archive format (reading and writing) in their own
+software, including proprietary software under their own license.
+
+2. Conditions. (2.1) Source redistributions of the tool retain the above
+copyright notice, this license and the disclaimer. (2.2) Binary
+redistributions reproduce the copyright notice, this license and the
+disclaimer in the accompanying documentation or another file available to
+the recipient. (2.3) Modified versions of the tool must be plainly marked
+as modified and must not be misrepresented as the original. (2.4) An
+implementation may carry the name "uds7" only if the archives it creates
+can be read by the reference tool; anyone changing the format names their
+version differently or marks it plainly as deviating. (2.5) The Rights
+Holder's name may not be used to present an implementation or modified
+version as originating from, reviewed or endorsed by the Rights Holder
+without express written consent.
+
+3. Third-party components. The tool may contain third-party components
+(for example an embedded Python runtime under the Python Software
+Foundation License). These remain subject to their own licenses; the
+notices accompany the tool.
+
+4. No warranty; limitation of liability. uds7 is provided "as is", without
+warranty of any kind, express or implied, including merchantability,
+fitness for a particular purpose and non-infringement. To the extent
+permitted by law, the Rights Holder is not liable for any damages arising
+from the use of or inability to use it, in particular for data loss.
+Mandatory statutory liability (in particular for intent, gross negligence
+and injury to life, body or health) remains unaffected.
+
+5. Miscellaneous. The Rights Holder may publish new versions of this
+license. Versions of the tool published under “UDS7 License 1.0” or
+“UDS7 License 1.1” remain under that version. Anyone who changes to a
+version of the tool published under “UDS7 License 1.2” -- by a new
+installation or by an update in which this license is accepted -- is
+subject to License 1.2 from that change on. If any provision is invalid,
+the remainder stays in force.
+The laws of the Federal Republic of Germany apply, excluding the UN
+Convention on Contracts for the International Sale of Goods.
+
+6. Anonymous counting during the update check. (6.1) The tool's window
+program counts anonymously. Every update request (version check) -- at
+start, as long as Help > Check for updates automatically is switched on,
+and via Help > Check for updates -- sends to threadcore.de: a random
+identifier of this installation (128 bits from the system's random
+generator, unrelated to device, user, names or files), the program version
+and the platform (Windows or Linux). The identifier is sent only in the
+request header, not in the address. (6.2) The server keeps only a salted
+hash of the identifier with the day of the last request, for at most 31
+days, and permanently only daily totals (active installations, update
+checks, version changes, per version and platform). The identifier itself
+and the IP address are not stored; the web server receives the IP address,
+as with every request, only for the connection. No personal data, no
+cookies, no third-party service. (6.3) Counting is part of every update
+request and cannot be switched off separately; the identifier stays stored
+on this computer. With Help > Check for updates automatically switched
+off, the program sends no request at start and sends only via Help > Check
+for updates. Switching counting off under an earlier version no longer
+applies from version 1.2 on.
