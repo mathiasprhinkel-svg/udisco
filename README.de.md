@@ -1,3 +1,7 @@
+> **Artikel:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
+> Gastbeitrag auf BuildForPeople (englisch, 24.12.2026) von Mathias P.R. Hinkel, Entwickler von UDiSCo: was verlustfreie Kompression von
+> Modellgewichten wirklich spart und wie man eine Kopie Byte für Byte prüft. Die Messwerte sind eigene Messungen von ThreadCore.
+
 ![UDiSCo 1.46.6](assets/udisco-de.jpg)
 
 # UDiSCo
@@ -42,12 +46,6 @@ udisco-uds7 extract archiv.uds7 <Zielordner>
   Abspielen selbst. [Im Browser starten](https://threadcore.de/udisco/udisco-uds7-156k-demo-2d.html) oder [die Datei](demo/udisco-uds7-156k-demo-2d.html) herunterladen und öffnen. Am besten am Computer mit aktueller Grafikkarte.
 
 Der Film veranschaulicht das Prinzip und ist keine Messung von UDiSCo.
-
-## Artikel
-
-**[Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)** (Gastbeitrag auf BuildForPeople, englisch, 24.12.2026)
-
-Was spart verlustfreie Kompression von KI-Modellgewichten wirklich? Der Beitrag zeigt es am Beispiel eines veröffentlichten Modells, erklärt, was beim Quantisieren verloren geht, und prüft eine Kopie Byte für Byte, bevor das Original gelöscht wird. Von Mathias P.R. Hinkel, Entwickler von UDiSCo; die Messwerte sind eigene Messungen von ThreadCore.
 
 ## Update-Suche
 
