@@ -52,6 +52,13 @@ Der Film veranschaulicht das Prinzip und ist keine Messung von UDiSCo.
 Bei der Suche nach Updates sendet das Fensterprogramm eine zufällige Kennung der Installation, die Programmversion und die Plattform an threadcore.de. Beim Start
 geschieht das, solange die automatische Suche eingeschaltet ist. Einzelheiten: Ziffer 6 der [Lizenz](LICENSE).
 
+## Forschung
+
+[H2I – How to Influence Inference](https://github.com/mathiasprhinkel-svg/h2i) ist ein Forschungsprogramm von KAI ZENITH zur Steuerung einer laufenden Inferenz
+bei unveränderten Gewichten. Eine seiner Fragen nutzt UDiSCo: ob die Komprimierbarkeit interner Aktivierungen als Signal
+für den Zustand einer Inferenz taugt. Es ist ein Programm aus Fragen und Versuchsaufbauten und enthält noch keine
+Messergebnisse.
+
 ## Lizenz
 
 > License: Proprietary – Free to Use  

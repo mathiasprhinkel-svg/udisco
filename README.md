@@ -52,6 +52,13 @@ The film illustrates the principle and is not a measurement of UDiSCo.
 When looking for updates, the window program sends a random installation ID, the program version and the platform to threadcore.de. It does so at start
 unless the automatic check is switched off. Details: section 6 of the [license](LICENSE).
 
+## Research
+
+[H2I – How to Influence Inference](https://github.com/mathiasprhinkel-svg/h2i) is a research programme of KAI ZENITH on steering a running inference without
+changing the trained weights. One of its questions uses UDiSCo: whether the compressibility of internal activations can
+serve as a signal for the state of an inference. It is a programme of questions and experiment designs; it holds no
+measurements yet.
+
 ## License
 
 > License: Proprietary – Free to Use  
