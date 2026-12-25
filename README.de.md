@@ -37,6 +37,34 @@ udisco-uds7 verify archiv.uds7
 udisco-uds7 extract archiv.uds7 <Zielordner>
 ```
 
+## Messungen
+
+**Nachmessung unter Linux: UDiSCo 1.46.6 gegen 7-Zip 26.01**
+
+In 10 von 13 Tests war das UDS7-Archiv kleiner als das kleinste von drei 7z-Archiven. Alle Dateien kamen beim Entpacken mit gleicher SHA-256 zurück.
+
+| Daten | UDS7 gegen 7z | UDS7 (B) | Bestes 7z (B) | Profil |
+|---|---:|---:|---:|---|
+| Calgary (14 Dateien) | −9,5 % | 687.042 | 758.849 (PPMd, o16) | research + ultra |
+| Canterbury (11 Dateien) | −23,9 % | 376.200 | 494.641 (LZMA2) | research + ultra |
+| Silesia (12 Dateien) | −10,0 % | 42.934.498 | 47.684.484 (PPMd) | mod |
+| Bibel | −11,2 % | 641.346 | 721.954 (PPMd, o16) | research + ultra |
+| CIA World Factbook | −9,7 % | 339.558 | 375.886 (PPMd, o16) | research + ultra |
+| E. coli | −5,5 % | 1.119.350 | 1.185.035 (LZMA2) | ultra |
+| enwik8 (Wikipedia, 100 MB) | −4,4 % | 21.883.139 | 22.894.516 (PPMd, o16) | mod |
+| Pi, 1 Mio. Stellen | −4,3 % | 416.402 | 435.075 (PPMd, o16) | research + ultra |
+| ThreadCore 1.2.1 (8 Dateien) | −28,3 % | 97.336 | 135.666 (LZMA2) | ultra |
+| Zufall | −2,2 % | 75.334 | 77.010 (LZMA2) | ultra |
+| Alphabet | +77,4 % | 346 | 195 (PPMd, o16) | mod |
+| Wiederholungen | +115,4 % | 321 | 149 (PPMd, o16) | mod |
+| Einzelzeichen | +186,9 % | 307 | 107 (LZMA2) | mod |
+
+Der Preis ist Zeit: Für ThreadCore 1.2.1 (333.255 Byte) brauchte ultra 43,6 s zum Packen und 2,8 s zum Entpacken, 7-Zip mit LZMA2 je unter 0,1 s. Das Archiv ist dafür 28,3 % kleiner als bei 7-Zip und 58,1 % kleiner als das mitgelieferte ZIP. Bei sehr kleinen oder rein künstlichen Dateien ist 7-Zip kleiner, weil ein UDS7-Archiv einige Hundert Byte Grundgröße hat.
+
+Gemessen am 25.12.2026 unter Debian 13 (AMD EPYC, 9 logische CPUs), automatisiert mit ChatGPT im Auftrag von ThreadCore, keine unabhängige Zertifizierung. 7-Zip mit -mx=9 -ms=on -mf=off, jeweils LZMA2, PPMd und PPMd mit Ordnung 16 und 256 MB. Calgary, Canterbury und Silesia sind Summen einzeln gepackter Dateien. Für UDS7 steht das kleinste geprüfte Profil, Silesia und enwik8 nur mit mod.
+
+Einzelwerte, Prüfsummen und Befehle: [messungen/2026-12-25-linux](messungen/2026-12-25-linux/README.md)
+
 ## Demo
 
 [![Film zur UDS7-Demo](assets/udisco-demo-poster.jpg)](https://github.com/mathiasprhinkel-svg/udisco/releases/download/demo/udisco-demo-720p.mp4)
