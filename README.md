@@ -39,7 +39,47 @@ udisco-uds7 extract archive.uds7 <target>
 
 ## Measurements
 
-**Re-measurement on Linux: UDiSCo 1.46.6 vs. 7-Zip 26.01**
+### Against 7-Zip, Zstandard, RAR and ZIP
+
+All files of a corpus joined into one file and packed as a whole. Smallest archive first.
+
+**Calgary · 3,251,493 B.** On Calgary, UDiSCo ranks 1st of five programs: 14.2% smaller than 7-Zip PPMd, 24.4% smaller than Zstandard, 27.3% smaller than RAR, 36.3% smaller than ZIP.
+
+| Method | Archive (B) | Pack | Extract |
+|---|---:|---:|---:|
+| **UDS7 research + ultra** | 674,371 | 158.17 s | 46.10 s |
+| **UDS7 ultra** | 679,723 | 164.84 s | 42.70 s |
+| **UDS7 max** | 740,423 | 63.14 s | 18.74 s |
+| 7-Zip PPMd | 785,677 | 0.60 s | 0.55 s |
+| 7-Zip PPMd, order 16 | 787,303 | 1.95 s | 2.04 s |
+| **UDS7 mod** | 787,521 | 1.35 s | 0.96 s |
+| 7-Zip LZMA2 optimised | 850,281 | 2.29 s | 0.18 s |
+| 7-Zip LZMA2 max | 852,805 | 0.48 s | 0.05 s |
+| **UDS7 research** | 853,564 | 5.55 s | 0.23 s |
+| Zstandard ultra 22 | 892,370 | 5.88 s | 0.03 s |
+| RAR 7.30 max | 927,949 | 0.43 s | 0.04 s |
+| ZIP max | 1,059,441 | 0.31 s | 0.03 s |
+
+**Silesia · 211,938,580 B.** On Silesia, UDiSCo is provisionally 2nd behind 7-Zip; its archive is 0.7% larger. The runs with ultra and research + ultra are still pending there; earlier attempts were aborted.
+
+| Method | Archive (B) | Pack | Extract |
+|---|---:|---:|---:|
+| 7-Zip PPMd, order 16 | 48,040,540 | 51.40 s | 52.09 s |
+| 7-Zip PPMd | 48,055,953 | 58.69 s | 57.88 s |
+| 7-Zip LZMA2 optimised | 48,318,900 | 106.79 s | 4.83 s |
+| **UDS7 max** | 48,380,993 | 1,001.31 s | 3.44 s |
+| **UDS7 mod** | 48,638,453 | 37.55 s | 5.70 s |
+| 7-Zip LZMA2 max | 48,687,915 | 112.38 s | 4.42 s |
+| **UDS7 research** | 49,212,292 | 242.99 s | 3.41 s |
+| Zstandard ultra 22 | 52,292,631 | 246.28 s | 0.50 s |
+| RAR 7.30 max | 53,123,773 | 30.57 s | 1.10 s |
+| ZIP max | 67,651,401 | 26.84 s | 1.59 s |
+
+UDiSCo 1.46.6, 7-Zip 26.01, Zstandard 1.5.7, RAR 7.30 and Info-ZIP 3.0 on Debian 13, as of 2026-12-26, automated measurements on behalf of ThreadCore. Every round trip checked by SHA-256. Times are single runs beside other load, not a speed ranking. Sizes are not comparable with the next table, which counts individually packed files.
+
+Individual values: [messungen/2026-12-26-linux](messungen/2026-12-26-linux/README.md)
+
+### Individually packed files vs. 7-Zip 26.01
 
 In 10 of 13 tests the UDS7 archive was smaller than the smallest of three 7z archives. All files came back with the same SHA-256 when extracted.
 
