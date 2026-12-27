@@ -45,19 +45,19 @@ udisco-uds7 extract archiv.uds7 <Zielordner>
 
 Alle Dateien eines Korpus zu einer Datei zusammengefügt und als Ganzes gepackt. Das kleinste Archiv steht oben.
 
-**Calgary · 3.251.493 B.** Bei Calgary liegt UDiSCo auf Platz 1 von fünf Programmen: 14,2 % kleiner als 7-Zip PPMd, 24,4 % kleiner als Zstandard, 27,3 % kleiner als RAR, 36,3 % kleiner als ZIP.
+**Calgary · 3.251.493 B.** Bei Calgary liegt UDiSCo auf Platz 1 von fünf Programmen: 14,2 % kleiner als 7-Zip PPMd, 24,4 % kleiner als Zstandard, 27,3 % kleiner als RAR, 36,4 % kleiner als ZIP.
 
 | Verfahren | Archiv (B) | Packen | Entpacken |
 |---|---:|---:|---:|
-| **UDS7 research + ultra** | 674.371 | 158,17 s | 46,10 s |
-| **UDS7 ultra** | 679.723 | 164,84 s | 42,70 s |
-| **UDS7 max** | 740.423 | 63,14 s | 18,74 s |
+| **UDS7 research + ultra** | 674.190 | 158,17 s | 46,10 s |
+| **UDS7 ultra** | 679.542 | 164,84 s | 42,70 s |
+| **UDS7 max** | 740.237 | 63,14 s | 18,74 s |
 | 7-Zip PPMd | 785.677 | 0,60 s | 0,55 s |
 | 7-Zip PPMd, Ordnung 16 | 787.303 | 1,95 s | 2,04 s |
-| **UDS7 mod** | 787.521 | 1,35 s | 0,96 s |
+| **UDS7 mod** | 787.338 | 1,35 s | 0,96 s |
 | 7-Zip LZMA2 optimiert | 850.281 | 2,29 s | 0,18 s |
 | 7-Zip LZMA2 max | 852.805 | 0,48 s | 0,05 s |
-| **UDS7 research** | 853.564 | 5,55 s | 0,23 s |
+| **UDS7 research** | 853.567 | 5,55 s | 0,23 s |
 | Zstandard ultra 22 | 892.370 | 5,88 s | 0,03 s |
 | RAR 7.30 max | 927.949 | 0,43 s | 0,04 s |
 | ZIP max | 1.059.441 | 0,31 s | 0,03 s |
@@ -69,43 +69,43 @@ Alle Dateien eines Korpus zu einer Datei zusammengefügt und als Ganzes gepackt.
 | 7-Zip PPMd, Ordnung 16 | 48.040.540 | 51,40 s | 52,09 s |
 | 7-Zip PPMd | 48.055.953 | 58,69 s | 57,88 s |
 | 7-Zip LZMA2 optimiert | 48.318.900 | 106,79 s | 4,83 s |
-| **UDS7 max** | 48.380.993 | 1.001,31 s | 3,44 s |
-| **UDS7 mod** | 48.638.453 | 37,55 s | 5,70 s |
+| **UDS7 max** | 48.380.806 | 1.001,31 s | 3,44 s |
+| **UDS7 mod** | 48.638.266 | 37,55 s | 5,70 s |
 | 7-Zip LZMA2 max | 48.687.915 | 112,38 s | 4,42 s |
-| **UDS7 research** | 49.212.292 | 242,99 s | 3,41 s |
+| **UDS7 research** | 49.212.295 | 242,99 s | 3,41 s |
 | Zstandard ultra 22 | 52.292.631 | 246,28 s | 0,50 s |
 | RAR 7.30 max | 53.123.773 | 30,57 s | 1,10 s |
 | ZIP max | 67.651.401 | 26,84 s | 1,59 s |
 
-UDiSCo 1.46.6, 7-Zip 26.01, Zstandard 1.5.7, RAR 7.30 und Info-ZIP 3.0 unter Debian 13, Stand 26.12.2026, automatisiert im Auftrag von ThreadCore gemessen. Jede Rückgabe per SHA-256 geprüft. Zeiten sind Einzelläufe neben anderer Last und keine Tempo-Rangliste. Die Größen sind nicht mit der nächsten Tabelle vergleichbar, dort zählen einzeln gepackte Dateien.
+UDS7-Größen mit UDiSCo 1.47.0 vom 27.12.2026. Alle Zeiten und die Größen der anderen Programme stammen aus der gemeinsamen Reihe vom 26.12.2026 mit UDiSCo 1.46.6, 7-Zip 26.01, Zstandard 1.5.7, RAR 7.30 und Info-ZIP 3.0 unter Debian 13. Jede Rückgabe per SHA-256 geprüft. Zeiten sind Einzelläufe neben anderer Last und keine Tempo-Rangliste. Die Größen sind nicht mit der nächsten Tabelle vergleichbar, dort zählen einzeln gepackte Dateien.
 
-Einzelwerte: [messungen/2026-12-26-linux](messungen/2026-12-26-linux/README.md)
+Einzelwerte: [messungen/2026-12-27-windows](messungen/2026-12-27-windows/README.md) (1.47.0) · [messungen/2026-12-26-linux](messungen/2026-12-26-linux/README.md)
 
 ### Einzeln gepackte Dateien gegen 7-Zip 26.01
 
-In 10 von 13 Tests war das UDS7-Archiv kleiner als das kleinste von drei 7z-Archiven. Alle Dateien kamen beim Entpacken mit gleicher SHA-256 zurück.
+In 12 von 13 Tests war das UDS7-Archiv kleiner als das kleinste von drei 7z-Archiven. Alle Dateien kamen beim Entpacken mit gleicher SHA-256 zurück.
 
 | Daten | UDS7 gegen 7z | UDS7 (B) | Bestes 7z (B) | Profil |
 |---|---:|---:|---:|---|
-| Calgary (14 Dateien) | −9,5 % | 687.042 | 758.849 (PPMd, o16) | research + ultra |
-| Canterbury (11 Dateien) | −23,9 % | 376.200 | 494.641 (LZMA2) | research + ultra |
-| Silesia (12 Dateien) | −10,0 % | 42.934.498 | 47.684.484 (PPMd) | mod |
-| Bibel | −11,2 % | 641.346 | 721.954 (PPMd, o16) | research + ultra |
-| CIA World Factbook | −9,7 % | 339.558 | 375.886 (PPMd, o16) | research + ultra |
-| E. coli | −5,5 % | 1.119.350 | 1.185.035 (LZMA2) | ultra |
-| enwik8 (Wikipedia, 100 MB) | −4,4 % | 21.883.139 | 22.894.516 (PPMd, o16) | mod |
-| Pi, 1 Mio. Stellen | −4,3 % | 416.402 | 435.075 (PPMd, o16) | research + ultra |
-| ThreadCore 1.2.1 (8 Dateien) | −28,3 % | 97.336 | 135.666 (LZMA2) | ultra |
-| Zufall | −2,2 % | 75.334 | 77.010 (LZMA2) | ultra |
-| Alphabet | +77,4 % | 346 | 195 (PPMd, o16) | mod |
-| Wiederholungen | +115,4 % | 321 | 149 (PPMd, o16) | mod |
-| Einzelzeichen | +186,9 % | 307 | 107 (LZMA2) | mod |
+| Calgary (14 Dateien) | −9,8 % | 684.774 | 758.849 (PPMd, o16) | research + ultra |
+| Canterbury (11 Dateien) | −24,3 % | 374.318 | 494.641 (LZMA2) | research + ultra |
+| Silesia (12 Dateien) | −10,0 % | 42.932.393 | 47.684.484 (PPMd) | mod |
+| Bibel | −11,2 % | 641.161 | 721.954 (PPMd, o16) | research + ultra |
+| CIA World Factbook | −9,7 % | 339.372 | 375.886 (PPMd, o16) | research + ultra |
+| E. coli | −5,6 % | 1.119.162 | 1.185.035 (LZMA2) | ultra |
+| enwik8 (Wikipedia, 100 MB) | −4,4 % | 21.882.977 | 22.894.516 (PPMd, o16) | mod |
+| Pi, 1 Mio. Stellen | −4,3 % | 416.214 | 435.075 (PPMd, o16) | research + ultra |
+| ThreadCore 1.2.1 (8 Dateien), UDiSCo 1.46.6 | −28,3 % | 97.336 | 135.666 (LZMA2) | ultra |
+| Zufall | −2,4 % | 75.146 | 77.010 (LZMA2) | ultra |
+| Alphabet | −17,9 % | 160 | 195 (PPMd, o16) | mod |
+| Wiederholungen | −10,1 % | 134 | 149 (PPMd, o16) | mod |
+| Einzelzeichen | +14,0 % | 122 | 107 (LZMA2) | mod |
 
-Der Preis ist Zeit: Für ThreadCore 1.2.1 (333.255 Byte) brauchte ultra 43,6 s zum Packen und 2,8 s zum Entpacken, 7-Zip mit LZMA2 je unter 0,1 s. Das Archiv ist dafür 28,3 % kleiner als bei 7-Zip und 58,1 % kleiner als das mitgelieferte ZIP. Bei sehr kleinen oder rein künstlichen Dateien ist 7-Zip kleiner, weil ein UDS7-Archiv einige Hundert Byte Grundgröße hat.
+Der Preis ist Zeit: Für ThreadCore 1.2.1 (333.255 Byte) brauchte ultra 43,6 s zum Packen und 2,8 s zum Entpacken, 7-Zip mit LZMA2 je unter 0,1 s. Das Archiv ist dafür 28,3 % kleiner als bei 7-Zip und 58,1 % kleiner als das mitgelieferte ZIP. Bei der Datei mit einem einzelnen Zeichen ist 7-Zip kleiner, weil ein UDS7-Archiv rund 120 Byte Grundgröße hat. Bis 1.46.6 waren es rund 300 Byte, deshalb gewinnen jetzt auch die beiden gleichförmigen Dateien.
 
-Gemessen am 25.12.2026 unter Debian 13 (AMD EPYC, 9 logische CPUs), automatisiert mit ChatGPT im Auftrag von ThreadCore, keine unabhängige Zertifizierung. 7-Zip mit -mx=9 -ms=on -mf=off, jeweils LZMA2, PPMd und PPMd mit Ordnung 16 und 256 MB. Calgary, Canterbury und Silesia sind Summen einzeln gepackter Dateien. Für UDS7 steht das kleinste geprüfte Profil, Silesia und enwik8 nur mit mod.
+UDS7-Werte mit UDiSCo 1.47.0 unter Windows vom 27.12.2026. 7-Zip-Werte, die ThreadCore-Zeile und die Zeiten gemessen am 25.12.2026 unter Debian 13 (AMD EPYC, 9 logische CPUs), automatisiert mit ChatGPT im Auftrag von ThreadCore, keine unabhängige Zertifizierung. 7-Zip mit -mx=9 -ms=on -mf=off, jeweils LZMA2, PPMd und PPMd mit Ordnung 16 und 256 MB. Calgary, Canterbury und Silesia sind Summen einzeln gepackter Dateien. Für UDS7 steht das kleinste geprüfte Profil, Silesia und enwik8 nur mit mod.
 
-Einzelwerte, Prüfsummen und Befehle: [messungen/2026-12-25-linux](messungen/2026-12-25-linux/README.md)
+Einzelwerte, Prüfsummen und Befehle: [messungen/2026-12-27-windows](messungen/2026-12-27-windows/README.md) (1.47.0) · [messungen/2026-12-25-linux](messungen/2026-12-25-linux/README.md)
 
 ## Demo
 
