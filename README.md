@@ -2,11 +2,11 @@
 > Guest post on BuildForPeople (24 December 2026) by Mathias P.R. Hinkel, developer of UDiSCo: what lossless compression of model weights
 > really saves, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
 
-![UDiSCo 1.47.0](assets/udisco-en.jpg)
+![UDiSCo 1.47.1](assets/udisco-en.jpg)
 
 # UDiSCo
 
-[Deutsch](README.de.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.47.0
+[Deutsch](README.de.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.47.1
 
 **UDiSCo compresses files losslessly by looking for structure in them.** It analyses the data, picks reversible transformations and a codec,
 and stores both together with the way back in a `.uds7` archive. Every file is restored bit for bit and checked against its SHA-256.
@@ -15,14 +15,14 @@ and stores both together with the way back in a `.uds7` archive. Every file is r
 
 | System | File |
 |---|---|
-| Windows (64 bit) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.0/udisco-uds7-1.47.0-setup.zip)** · [directly as .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.0/udisco-uds7-1.47.0-setup.exe) |
-| Linux (x86-64) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.0/udisco-uds7-1.47.0-setup-linux.zip)** · [directly as .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.0/udisco-uds7-1.47.0-setup.sh) |
+| Windows (64 bit) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup.zip)** · [directly as .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup.exe) |
+| Linux (x86-64) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup-linux.zip)** · [directly as .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup.sh) |
 
-Linux needs glibc 2.34 or newer and libstdc++ from GCC 13 or newer.
+Linux needs glibc 2.34 or newer. The C++ runtime is built in.
 
 Trouble with the download? Take the ZIP: some browsers and virus scanners stop single `.exe` or `.sh` files. Each ZIP holds exactly the same setup; unpack it and start it.
 
-Checksums: `SHA256SUMS` in the [release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.47.0). The setups are identical to those on [threadcore.de](https://threadcore.de/udisco/).
+Checksums: `SHA256SUMS` in the [release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.47.1). The setups are identical to those on [threadcore.de](https://threadcore.de/udisco/).
 The Windows setup is signed with ThreadCore's own certificate, which Windows does not know. Windows may therefore show a warning; compare the checksum first.
 
 ## What it does
@@ -77,9 +77,9 @@ All files of a corpus joined into one file and packed as a whole. Smallest archi
 | RAR 7.30 max | 53,123,773 | 30.57 s | 1.10 s |
 | ZIP max | 67,651,401 | 26.84 s | 1.59 s |
 
-UDS7 sizes with UDiSCo 1.47.0 of 2026-12-27. All times and the sizes of the other programs come from the joint series of 2026-12-26 with UDiSCo 1.46.6, 7-Zip 26.01, Zstandard 1.5.7, RAR 7.30 and Info-ZIP 3.0 on Debian 13. Every round trip checked by SHA-256. Times are single runs beside other load, not a speed ranking. Sizes are not comparable with the next table, which counts individually packed files.
+UDS7 sizes with UDiSCo 1.47.1 of 2026-12-27. All times and the sizes of the other programs come from the joint series of 2026-12-26 with UDiSCo 1.46.6, 7-Zip 26.01, Zstandard 1.5.7, RAR 7.30 and Info-ZIP 3.0 on Debian 13. Every round trip checked by SHA-256. Times are single runs beside other load, not a speed ranking. Sizes are not comparable with the next table, which counts individually packed files.
 
-Individual values: [messungen/2026-12-27-windows](messungen/2026-12-27-windows/README.md) (1.47.0) · [messungen/2026-12-26-linux](messungen/2026-12-26-linux/README.md)
+Individual values: [messungen/2026-12-27-windows-1.47.1](messungen/2026-12-27-windows-1.47.1/README.md) (1.47.1) · [messungen/2026-12-27-windows](messungen/2026-12-27-windows/README.md) (1.47.0) · [messungen/2026-12-26-linux](messungen/2026-12-26-linux/README.md)
 
 ### Individually packed files vs. 7-Zip 26.01
 
@@ -87,8 +87,8 @@ In 12 of 13 tests the UDS7 archive was smaller than the smallest of three 7z arc
 
 | Data | UDS7 vs. 7z | UDS7 (B) | Best 7z (B) | Profile |
 |---|---:|---:|---:|---|
-| Calgary (14 files) | −9.8% | 684,774 | 758,849 (PPMd, o16) | research + ultra |
-| Canterbury (11 files) | −24.3% | 374,318 | 494,641 (LZMA2) | research + ultra |
+| Calgary (14 files) | −9.8% | 684,335 | 758,849 (PPMd, o16) | research + ultra |
+| Canterbury (11 files) | −24.4% | 374,116 | 494,641 (LZMA2) | research + ultra |
 | Silesia (12 files) | −10.0% | 42,932,393 | 47,684,484 (PPMd) | mod |
 | Bible | −11.2% | 641,161 | 721,954 (PPMd, o16) | research + ultra |
 | CIA World Factbook | −9.7% | 339,372 | 375,886 (PPMd, o16) | research + ultra |
@@ -103,9 +103,9 @@ In 12 of 13 tests the UDS7 archive was smaller than the smallest of three 7z arc
 
 The price is time: for ThreadCore 1.2.1 (333,255 bytes) ultra took 43.6 s to pack and 2.8 s to extract, 7-Zip with LZMA2 less than 0.1 s each. In return the archive is 28.3% smaller than with 7-Zip and 58.1% smaller than the supplied ZIP. For the file with a single character 7-Zip is smaller, because a UDS7 archive has a base size of about 120 bytes. Up to 1.46.6 it was about 300 bytes, which is why the two repetitive files now also win.
 
-UDS7 values with UDiSCo 1.47.0 on Windows, 2026-12-27. 7-Zip values, the ThreadCore row and the times measured on 2026-12-25 on Debian 13 (AMD EPYC, 9 logical CPUs), automated with ChatGPT on behalf of ThreadCore, not an independent certification. 7-Zip with -mx=9 -ms=on -mf=off, using LZMA2, PPMd and PPMd with order 16 and 256 MB. Calgary, Canterbury and Silesia are sums of individually packed files. UDS7 shows the smallest profile tested; Silesia and enwik8 were tested with mod only.
+UDS7 values with UDiSCo 1.47.1 on Windows, 2026-12-27. Some single text files (bib, asyoulik.txt, progl, paper1 and others) packed with max or ultra need UDiSCo 1.47.1 or newer to open. The switch `--alter-kopf` packs for older versions. 7-Zip values, the ThreadCore row and the times measured on 2026-12-25 on Debian 13 (AMD EPYC, 9 logical CPUs), automated with ChatGPT on behalf of ThreadCore, not an independent certification. 7-Zip with -mx=9 -ms=on -mf=off, using LZMA2, PPMd and PPMd with order 16 and 256 MB. Calgary, Canterbury and Silesia are sums of individually packed files. UDS7 shows the smallest profile tested; Silesia and enwik8 were tested with mod only.
 
-Individual values, checksums and commands: [messungen/2026-12-27-windows](messungen/2026-12-27-windows/README.md) (1.47.0) · [messungen/2026-12-25-linux](messungen/2026-12-25-linux/README.md)
+Individual values, checksums and commands: [messungen/2026-12-27-windows-1.47.1](messungen/2026-12-27-windows-1.47.1/README.md) (1.47.1) · [messungen/2026-12-27-windows](messungen/2026-12-27-windows/README.md) (1.47.0) · [messungen/2026-12-25-linux](messungen/2026-12-25-linux/README.md)
 
 ## Demo
 
