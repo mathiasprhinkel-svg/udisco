@@ -2,11 +2,11 @@
 > Guest post on BuildForPeople (24 December 2026) by Mathias P.R. Hinkel, developer of UDiSCo: what lossless compression of model weights
 > really saves, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
 
-![UDiSCo 1.47.1](assets/udisco-en.jpg)
+![UDiSCo 1.47.2](assets/udisco-en.jpg)
 
 # UDiSCo
 
-[Deutsch](README.de.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.47.1
+[Deutsch](README.de.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.47.2
 
 **UDiSCo compresses files losslessly by looking for structure in them.** It analyses the data, picks reversible transformations and a codec,
 and stores both together with the way back in a `.uds7` archive. Every file is restored bit for bit and checked against its SHA-256.
@@ -15,14 +15,14 @@ and stores both together with the way back in a `.uds7` archive. Every file is r
 
 | System | File |
 |---|---|
-| Windows (64 bit) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup.zip)** · [directly as .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup.exe) |
-| Linux (x86-64) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup-linux.zip)** · [directly as .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.1/udisco-uds7-1.47.1-setup.sh) |
+| Windows (64 bit) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup.zip)** · [directly as .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup.exe) |
+| Linux (x86-64) | **[Setup as ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup-linux.zip)** · [directly as .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup.sh) |
 
 Linux needs glibc 2.34 or newer. The C++ runtime is built in.
 
 Trouble with the download? Take the ZIP: some browsers and virus scanners stop single `.exe` or `.sh` files. Each ZIP holds exactly the same setup; unpack it and start it.
 
-Checksums: `SHA256SUMS` in the [release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.47.1). The setups are identical to those on [threadcore.de](https://threadcore.de/udisco/).
+Checksums: `SHA256SUMS` in the [release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.47.2). The setups are identical to those on [threadcore.de](https://threadcore.de/udisco/).
 The Windows setup is signed with ThreadCore's own certificate, which Windows does not know. Windows may therefore show a warning; compare the checksum first.
 
 ## What it does
