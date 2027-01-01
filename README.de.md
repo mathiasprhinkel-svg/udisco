@@ -2,11 +2,11 @@
 > Gastbeitrag auf BuildForPeople (englisch, 24.12.2026) von Mathias P.R. Hinkel, Entwickler von UDiSCo: was verlustfreie Kompression von
 > Modellgewichten wirklich spart und wie man eine Kopie Byte für Byte prüft. Die Messwerte sind eigene Messungen von ThreadCore.
 
-![UDiSCo 1.47.2](assets/udisco-de.jpg)
+![UDiSCo 1.47.3](assets/udisco-de.jpg)
 
 # UDiSCo
 
-[English](README.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.47.2
+[English](README.md) · [threadcore.de/udisco](https://threadcore.de/udisco/) · Version 1.47.3
 
 **UDiSCo komprimiert Dateien verlustfrei, indem es nach Strukturen darin sucht.** Es untersucht die Daten, wählt umkehrbare Transformationen und
 einen Codec und legt beides samt Rückweg in einem `.uds7`-Archiv ab. Jede Datei kommt bitgenau zurück und wird gegen ihre SHA-256 geprüft.
@@ -15,14 +15,14 @@ einen Codec und legt beides samt Rückweg in einem `.uds7`-Archiv ab. Jede Datei
 
 | System | Datei |
 |---|---|
-| Windows (64 Bit) | **[Setup als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup.zip)** · [direkt als .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup.exe) |
-| Linux (x86-64) | **[Setup als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup-linux.zip)** · [direkt als .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.2/udisco-uds7-1.47.2-setup.sh) |
+| Windows (64 Bit) | **[Setup als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.3/udisco-uds7-1.47.3-setup.zip)** · [direkt als .exe](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.3/udisco-uds7-1.47.3-setup.exe) |
+| Linux (x86-64) | **[Setup als ZIP](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.3/udisco-uds7-1.47.3-setup-linux.zip)** · [direkt als .sh](https://github.com/mathiasprhinkel-svg/udisco/releases/download/v1.47.3/udisco-uds7-1.47.3-setup.sh) |
 
 Linux braucht glibc ab 2.34. Die C++-Laufzeit ist eingebaut.
 
 Probleme beim Download? Nimm die ZIP: Manche Browser und Virenscanner halten einzelne `.exe`- oder `.sh`-Dateien an. Jede ZIP enthält genau dasselbe Setup; entpacken und starten.
 
-Prüfsummen: `SHA256SUMS` im [Release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.47.2). Die Setups sind dieselben wie auf [threadcore.de](https://threadcore.de/udisco/).
+Prüfsummen: `SHA256SUMS` im [Release](https://github.com/mathiasprhinkel-svg/udisco/releases/tag/v1.47.3). Die Setups sind dieselben wie auf [threadcore.de](https://threadcore.de/udisco/).
 Das Windows-Setup ist mit dem eigenen Zertifikat von ThreadCore signiert, das Windows nicht kennt. Windows kann deshalb warnen; vergleiche vorher die Prüfsumme.
 
 ## Was es kann
@@ -32,6 +32,7 @@ Das Windows-Setup ist mit dem eigenen Zertifikat von ThreadCore signiert, das Wi
 - Stufen `min` (am schnellsten), `mod` (ausgewogen), `max` (klein, langsam) und `ultra` (alle Kandidaten)
 - Liest und wandelt zip, tar, tar.gz, tar.bz2, tar.xz, tar.zst, gz, bz2, xz, zst, lzma und 7z
 - Eigene Packziele für Gewichte von KI-Modellen (`model`, `gchunk`)
+- Legt viele fertige Dateien unverändert in einer Datei ab, direkt nutzbar ohne Entpacken (`buendeln`), und führt stückweise gepackte Archive zusammen (`zusammenfuehren`)
 
 ```text
 udisco-uds7 pack   <Ordner> archiv.uds7 --stufe mod
